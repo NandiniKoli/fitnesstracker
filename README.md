@@ -1,6 +1,6 @@
 # 🏋️ Fitness Tracker App
 
-A simple Android Fitness Tracker application developed in **Java** using **Android Studio**. The application helps users record and manage their daily fitness activities through an intuitive interface.
+A simple Android application built with Java and Android Studio to track and manage daily fitness activities.
 
 ## 📌 Features
 
